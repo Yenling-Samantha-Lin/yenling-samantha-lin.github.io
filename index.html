@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samantha Lin | Data & Business Analyst</title>
+  <meta name="description" content="Samantha Lin, Data and Business Analyst in Canterbury, New Zealand.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header (the same on every page) ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a class="logo" href="index.html">Samantha Lin</a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav__links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="videos.html">Videos</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO: replace images/hero.jpg with your own photo -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__text">
+          <span class="label">Data &amp; Business Analyst &middot; Canterbury, NZ</span>
+          <h1>From restaurant owner to data analyst.<br>I turn data into decisions.</h1>
+          <p>Master of Applied Computing student with 9 years of business experience, from running a restaurant to B2B sales.</p>
+          <a class="btn" href="projects.html">View my projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section class="section">
+      <div class="container split">
+        <div>
+          <span class="label">About me</span>
+          <h2>Business owner turned analyst.</h2>
+          <p>I ran my own restaurant for seven years and opened retail channels in international sales. Now I use Python, SQL and Excel to find the story in the numbers.</p>
+          <a class="btn btn--outline" href="about.html">My background</a>
+        </div>
+        <img src="images/about.jpg" alt="Samantha Lin">
+      </div>
+    </section>
+
+    <!-- 3. SKILLS: two cards with link buttons -->
+    <section class="section section--sand">
+      <div class="container two-cards">
+        <div class="card">
+          <div class="card__top">
+            <div><h3>Data analysis</h3><p class="small muted">Cleaning, analysing and charting real datasets.</p></div>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>
+          </div>
+          <a class="link-btn" href="projects/rent-analysis.html">Python and Pandas</a>
+          <a class="link-btn" href="projects/cycle-rentals.html">SQL and Jupyter</a>
+          <a class="link-btn" href="projects/excel-automation.html">Excel automation</a>
+          <a class="link-btn" href="projects.html">Power BI (learning)</a>
+        </div>
+        <div class="card">
+          <div class="card__top">
+            <div><h3>Business and web</h3><p class="small muted">Turning findings into things people can use.</p></div>
+            <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM8 7V4h8v3"/></svg>
+          </div>
+          <a class="link-btn" href="about.html">Requirements and reports</a>
+          <a class="link-btn" href="about.html">Process documents (SOPs)</a>
+          <a class="link-btn" href="projects/burger-house.html">Web design with HTML and CSS</a>
+          <a class="link-btn" href="videos.html">Project videos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS -->
+    <section class="section">
+      <div class="container">
+        <h2>Latest projects</h2>
+        <div class="project-grid">
+        <article class="project">
+          <a href="projects/rent-analysis.html"><img src="images/project-rent-analysis.jpg" alt="Rent analysis project cover"></a>
+          <h3><a href="projects/rent-analysis.html">Rent analysis</a></h3>
+          <p><strong>Christchurch vs Selwyn.</strong> Python, Pandas and matplotlib on public rent data.</p>
+        </article>
+        <article class="project">
+          <a href="projects/cycle-rentals.html"><img src="images/project-cycle-rentals.jpg" alt="Cycle rentals project cover"></a>
+          <h3><a href="projects/cycle-rentals.html">Cycle rentals</a></h3>
+          <p><strong>Data integration.</strong> A Python app and Jupyter report for a bike rental business.</p>
+        </article>
+        <article class="project">
+          <a href="projects/burger-house.html"><img src="images/project-burger-house.jpg" alt="The Burger House site project cover"></a>
+          <h3><a href="projects/burger-house.html">The Burger House site</a></h3>
+          <p><strong>A web design concept.</strong> A sample restaurant website built with HTML, CSS and JavaScript.</p>
+        </article>
+        <article class="project">
+          <a href="projects/excel-automation.html"><img src="images/project-excel-automation.jpg" alt="Excel automation project cover"></a>
+          <h3><a href="projects/excel-automation.html">Excel automation</a></h3>
+          <p><strong>Saved 4 hours a week.</strong> Replaced paper cost and sales tracking in a bakery.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Contact band and footer (the same on every page) ===== -->
+  <section class="contact-band">
+    <div class="container">
+      <h2>Let's talk about your data.</h2>
+      <a class="btn btn--light" href="contact.html">Get in touch</a>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container">
+      <span>&copy; <span class="year">2026</span> Samantha Lin</span>
+      <span>
+        <a href="https://www.linkedin.com/">LinkedIn</a>
+        <a href="https://github.com/Yenling-Samantha-Lin">GitHub</a>
+        <a href="mailto:happy2004lily@gmail.com">Email</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
