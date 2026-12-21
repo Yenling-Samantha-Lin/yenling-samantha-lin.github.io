@@ -163,3 +163,29 @@ img { max-width: 100%; display: block; }
   .nav__links.is-open { display: flex; }
   .nav__links a { display: block; padding: var(--space-3) var(--space-4); }
 }
+
+/* ---------- 9. Countdown timer ---------- */
+.timer-page { background: #eef5e9; }
+.timer-page main { text-align: center; }
+.timer-tree { display: block; width: 260px; margin: 8px auto 24px; border-radius: 32px; box-shadow: 0 10px 24px rgba(31, 61, 43, .12); }
+.timer { display: flex; justify-content: center; align-items: center; gap: 12px; margin: 32px 0; }
+.timer input { width: 110px; height: 110px; border: none; border-radius: 28px; background: #fffdf7; box-shadow: 0 8px 20px rgba(31, 61, 43, .15); font-family: var(--font-head); font-size: 48px; font-weight: 700; text-align: center; color: var(--heading); }
+.timer span { font-size: 48px; font-weight: 700; color: var(--brand); }
+.timer-buttons { display: flex; justify-content: center; gap: 16px; }
+.timer-buttons button { padding: 14px 40px; border: none; border-radius: 999px; font-family: var(--font-head); font-size: 18px; font-weight: 700; color: #fff; cursor: pointer; }
+#start { background: var(--brand); }
+#cancel { background: #b84a32; }
+#message { margin-top: 24px; font-size: 20px; }
+
+@media (max-width: 768px) {
+  .timer input { width: 80px; height: 80px; font-size: 34px; }
+  .timer span { font-size: 34px; }
+}
+
+/* Tree fade and glowing ring */
+.tree-frame { position: relative; width: 280px; height: 280px; margin: 8px auto 24px; }
+.tree-frame .timer-tree { position: absolute; top: 10px; left: 10px; width: 260px; margin: 0; transition: opacity 2s ease; }
+.tree-hidden { opacity: 0; }
+.tree-ring { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.tree-ring rect { fill: none; stroke: #8fbc8f; stroke-width: 6; stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 0; opacity: 0; transition: stroke-dashoffset 1s linear; }
+.tree-ring.is-running rect { opacity: 1; }v
